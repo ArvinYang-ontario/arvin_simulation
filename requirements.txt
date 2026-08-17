@@ -1,0 +1,12 @@
+dotenv
+pandas
+numpy
+ipykernel
+pyodbc
+pymc
+scipy
+matplotlib 
+seaborn
+ipywidgets
+xgboost
+lifelines
